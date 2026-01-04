@@ -1,0 +1,20 @@
+# Ignore settings folders everywhere
+.settings/
+
+# Ignore build output folders everywhere
+Debug/
+Release/
+build/
+bin/
+obj/
+
+# Ignore specific compiled artifacts
+*.o
+*.elf
+*.list
+*.map
+*.bin
+
+# STM32 specific (CubeIDE/MX)
+.pdm
+.mxproject
